@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T23:47:18Z",
+  "lastUpdated": "2026-11-29T03:57:07Z",
   "currentGw": 12,
   "eventStatuses": {
     "1": {
@@ -132,7 +132,7 @@
       "is_next": false,
       "deadline_time": "2026-11-27T18:30:00Z",
       "bonus_added": false,
-      "leagues": "Updating",
+      "leagues": "",
       "points": "",
       "daily_status": [
         {
@@ -4445,7 +4445,7 @@
       "team_name": "Coventry City",
       "team_id": 7,
       "event_points": 0,
-      "now_cost": "5.3",
+      "now_cost": "5.2",
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
@@ -5525,7 +5525,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 0,
-      "now_cost": "6.2",
+      "now_cost": "6.1",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
@@ -7865,7 +7865,7 @@
       "team_name": "Leeds",
       "team_id": 13,
       "event_points": 0,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "opponent": "COV",
       "opponent_short": "COV",
       "difficulty": 2,
@@ -8711,7 +8711,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 0,
-      "now_cost": "6.7",
+      "now_cost": "6.8",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
@@ -9035,7 +9035,7 @@
       "team_name": "Man City",
       "team_id": 15,
       "event_points": 0,
-      "now_cost": "6.9",
+      "now_cost": "6.8",
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 5,
@@ -9701,7 +9701,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 0,
-      "now_cost": "4.8",
+      "now_cost": "4.7",
       "opponent": "BRE",
       "opponent_short": "BRE",
       "difficulty": 3,
@@ -10997,7 +10997,7 @@
       "team_name": "Nott'm Forest",
       "team_id": 18,
       "event_points": 0,
-      "now_cost": "4.2",
+      "now_cost": "4.1",
       "opponent": "CHE",
       "opponent_short": "CHE",
       "difficulty": 4,
@@ -21917,12 +21917,12 @@
               "element": 45
             },
             {
-              "value": 18,
-              "element": 34
+              "value": 19,
+              "element": 36
             },
             {
-              "value": 17,
-              "element": 36
+              "value": 18,
+              "element": 34
             },
             {
               "value": 16,
@@ -21958,10 +21958,6 @@
             },
             {
               "value": 2,
-              "element": 32
-            },
-            {
-              "value": 2,
               "element": 618
             }
           ],
@@ -21975,12 +21971,12 @@
               "element": 316
             },
             {
-              "value": 18,
-              "element": 300
+              "value": 22,
+              "element": 305
             },
             {
               "value": 18,
-              "element": 305
+              "element": 300
             },
             {
               "value": 17,
@@ -22036,11 +22032,11 @@
               "element": 53
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 37
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 47
             },
             {
@@ -22064,12 +22060,8 @@
               "element": 34
             },
             {
-              "value": 2,
+              "value": 3,
               "element": 32
-            },
-            {
-              "value": 2,
-              "element": 630
             },
             {
               "value": 1,
@@ -22078,6 +22070,10 @@
             {
               "value": 1,
               "element": 618
+            },
+            {
+              "value": 1,
+              "element": 630
             },
             {
               "value": 1,
@@ -22091,11 +22087,11 @@
             },
             {
               "value": 11,
-              "element": 304
+              "element": 315
             },
             {
-              "value": 11,
-              "element": 315
+              "value": 10,
+              "element": 304
             },
             {
               "value": 10,
@@ -24053,7 +24049,7 @@
           "total_points": 604,
           "rank": 4394771,
           "rank_sort": 4428525,
-          "overall_rank": 5044915,
+          "overall_rank": 5044909,
           "percentile_rank": 40,
           "overall_rank_percentage": "45",
           "bank": 13,
@@ -25808,7 +25804,7 @@
           "total_points": 647,
           "rank": 10566064,
           "rank_sort": 10585848,
-          "overall_rank": 2882355,
+          "overall_rank": 2882353,
           "percentile_rank": 95,
           "overall_rank_percentage": "26",
           "bank": 3,
@@ -27523,7 +27519,7 @@
           "total_points": 639,
           "rank": 6318349,
           "rank_sort": 6332952,
-          "overall_rank": 3272341,
+          "overall_rank": 3272339,
           "percentile_rank": 60,
           "overall_rank_percentage": "29",
           "bank": 4,
@@ -29259,7 +29255,7 @@
           "total_points": 616,
           "rank": 9435670,
           "rank_sort": 9455346,
-          "overall_rank": 4442519,
+          "overall_rank": 4442515,
           "percentile_rank": 85,
           "overall_rank_percentage": "39",
           "bank": 10,
@@ -31019,7 +31015,7 @@
           "total_points": 595,
           "rank": 6318349,
           "rank_sort": 6332956,
-          "overall_rank": 5504177,
+          "overall_rank": 5504171,
           "percentile_rank": 60,
           "overall_rank_percentage": "49",
           "bank": 5,
@@ -32741,7 +32737,7 @@
           "total_points": 662,
           "rank": 5399901,
           "rank_sort": 5436399,
-          "overall_rank": 2192805,
+          "overall_rank": 2192803,
           "percentile_rank": 50,
           "overall_rank_percentage": "19",
           "bank": 1,
@@ -34449,7 +34445,7 @@
           "total_points": 348,
           "rank": 914580,
           "rank_sort": 924645,
-          "overall_rank": 10655647,
+          "overall_rank": 10655634,
           "percentile_rank": 10,
           "overall_rank_percentage": "94",
           "bank": 113,
@@ -36171,7 +36167,7 @@
           "total_points": 661,
           "rank": 2649919,
           "rank_sort": 2651329,
-          "overall_rank": 2241721,
+          "overall_rank": 2241719,
           "percentile_rank": 25,
           "overall_rank_percentage": "20",
           "bank": 1,
