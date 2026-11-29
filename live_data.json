@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T03:57:07Z",
+  "lastUpdated": "2026-11-29T12:49:11Z",
   "currentGw": 12,
   "eventStatuses": {
     "1": {
@@ -133,7 +133,7 @@
       "deadline_time": "2026-11-27T18:30:00Z",
       "bonus_added": false,
       "leagues": "",
-      "points": "",
+      "points": "l",
       "daily_status": [
         {
           "bonus_added": false,
@@ -151,7 +151,7 @@
           "bonus_added": false,
           "date": "2026-11-29",
           "event": 12,
-          "points": ""
+          "points": "l"
         }
       ]
     },
@@ -5440,8 +5440,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "209": {
       "id": 209,
@@ -5458,8 +5458,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "226": {
       "id": 226,
@@ -5470,14 +5470,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.5",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "227": {
       "id": 227,
@@ -5494,8 +5494,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "228": {
       "id": 228,
@@ -5512,8 +5512,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "229": {
       "id": 229,
@@ -5530,8 +5530,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "230": {
       "id": 230,
@@ -5542,14 +5542,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.5",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "231": {
       "id": 231,
@@ -5560,14 +5560,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.7",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "232": {
       "id": 232,
@@ -5578,14 +5578,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.8",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "233": {
       "id": 233,
@@ -5596,14 +5596,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.6",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "234": {
       "id": 234,
@@ -5620,8 +5620,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "235": {
       "id": 235,
@@ -5638,8 +5638,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "236": {
       "id": 236,
@@ -5650,14 +5650,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 5,
       "now_cost": "6.7",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "238": {
       "id": 238,
@@ -5668,14 +5668,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.5",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "239": {
       "id": 239,
@@ -5686,14 +5686,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.0",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "242": {
       "id": 242,
@@ -5710,8 +5710,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "243": {
       "id": 243,
@@ -5728,8 +5728,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "244": {
       "id": 244,
@@ -5746,8 +5746,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "245": {
       "id": 245,
@@ -5758,14 +5758,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.3",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "246": {
       "id": 246,
@@ -5782,8 +5782,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "247": {
       "id": 247,
@@ -5794,14 +5794,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.3",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "248": {
       "id": 248,
@@ -5818,8 +5818,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "249": {
       "id": 249,
@@ -5830,14 +5830,14 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.7",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "649": {
       "id": 649,
@@ -5854,8 +5854,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "654": {
       "id": 654,
@@ -5872,8 +5872,8 @@
       "opponent_short": "LIV",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "250": {
       "id": 250,
@@ -8386,14 +8386,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.5",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "351": {
       "id": 351,
@@ -8410,8 +8410,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "352": {
       "id": 352,
@@ -8428,8 +8428,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "353": {
       "id": 353,
@@ -8446,8 +8446,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "354": {
       "id": 354,
@@ -8464,8 +8464,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "355": {
       "id": 355,
@@ -8482,8 +8482,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "356": {
       "id": 356,
@@ -8494,14 +8494,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.4",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "357": {
       "id": 357,
@@ -8512,14 +8512,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": -1,
       "now_cost": "5.1",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "358": {
       "id": 358,
@@ -8530,14 +8530,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "359": {
       "id": 359,
@@ -8554,8 +8554,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "360": {
       "id": 360,
@@ -8572,8 +8572,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "361": {
       "id": 361,
@@ -8590,8 +8590,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "362": {
       "id": 362,
@@ -8602,14 +8602,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.1",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "363": {
       "id": 363,
@@ -8626,8 +8626,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "364": {
       "id": 364,
@@ -8644,8 +8644,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "365": {
       "id": 365,
@@ -8662,8 +8662,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "366": {
       "id": 366,
@@ -8674,14 +8674,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "7.6",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "367": {
       "id": 367,
@@ -8698,8 +8698,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "368": {
       "id": 368,
@@ -8710,14 +8710,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 9,
       "now_cost": "6.8",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "369": {
       "id": 369,
@@ -8728,14 +8728,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.7",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "370": {
       "id": 370,
@@ -8752,8 +8752,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "371": {
       "id": 371,
@@ -8770,8 +8770,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "372": {
       "id": 372,
@@ -8782,14 +8782,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.4",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "373": {
       "id": 373,
@@ -8806,8 +8806,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "374": {
       "id": 374,
@@ -8824,8 +8824,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "375": {
       "id": 375,
@@ -8842,8 +8842,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "376": {
       "id": 376,
@@ -8860,8 +8860,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "377": {
       "id": 377,
@@ -8878,8 +8878,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "378": {
       "id": 378,
@@ -8896,8 +8896,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "379": {
       "id": 379,
@@ -8908,14 +8908,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "9.4",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "380": {
       "id": 380,
@@ -8932,8 +8932,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "381": {
       "id": 381,
@@ -8950,8 +8950,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "382": {
       "id": 382,
@@ -8968,8 +8968,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "383": {
       "id": 383,
@@ -8986,8 +8986,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "579": {
       "id": 579,
@@ -9004,8 +9004,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "627": {
       "id": 627,
@@ -9016,14 +9016,14 @@
       "team": "LIV",
       "team_name": "Liverpool",
       "team_id": 14,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "8.1",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 45,
+      "match_status": "live",
+      "status_label": "🟢 Live (45')"
     },
     "155": {
       "id": 155,
@@ -20183,30 +20183,30 @@
       "223": 0,
       "224": 0,
       "225": 0,
-      "226": 0,
+      "226": 1,
       "227": 0,
       "228": 0,
       "229": 0,
-      "230": 0,
-      "231": 0,
-      "232": 0,
-      "233": 0,
+      "230": 1,
+      "231": 1,
+      "232": 1,
+      "233": 1,
       "234": 0,
       "235": 0,
-      "236": 0,
+      "236": 5,
       "237": 0,
-      "238": 0,
-      "239": 0,
+      "238": 1,
+      "239": 1,
       "240": 0,
       "241": 0,
       "242": 0,
       "243": 0,
       "244": 0,
-      "245": 0,
+      "245": 1,
       "246": 0,
-      "247": 0,
+      "247": 1,
       "248": 0,
-      "249": 0,
+      "249": 1,
       "250": 0,
       "251": 0,
       "252": 0,
@@ -20307,36 +20307,36 @@
       "347": 1,
       "348": 0,
       "349": 0,
-      "350": 0,
+      "350": 1,
       "351": 0,
       "352": 0,
       "353": 0,
       "354": 0,
       "355": 0,
-      "356": 0,
-      "357": 0,
-      "358": 0,
+      "356": 1,
+      "357": -1,
+      "358": 1,
       "359": 0,
       "360": 0,
       "361": 0,
-      "362": 0,
+      "362": 1,
       "363": 0,
       "364": 0,
       "365": 0,
-      "366": 0,
+      "366": 6,
       "367": 0,
-      "368": 0,
-      "369": 0,
+      "368": 9,
+      "369": 1,
       "370": 0,
       "371": 0,
-      "372": 0,
+      "372": 1,
       "373": 0,
       "374": 0,
       "375": 0,
       "376": 0,
       "377": 0,
       "378": 0,
-      "379": 0,
+      "379": 1,
       "380": 0,
       "381": 0,
       "382": 0,
@@ -20584,7 +20584,7 @@
       "624": 0,
       "625": 0,
       "626": 0,
-      "627": 0,
+      "627": 1,
       "628": 0,
       "629": 0,
       "630": 1,
@@ -22147,14 +22147,270 @@
       "finished_provisional": false,
       "id": 114,
       "kickoff_time": "2026-11-29T12:00:00Z",
-      "minutes": 0,
+      "minutes": 45,
       "provisional_start_time": false,
-      "started": false,
+      "started": true,
       "team_a": 14,
-      "team_a_score": null,
+      "team_a_score": 1,
       "team_h": 9,
-      "team_h_score": null,
-      "stats": [],
+      "team_h_score": 1,
+      "stats": [
+        {
+          "identifier": "goals_scored",
+          "a": [
+            {
+              "value": 1,
+              "element": 368
+            }
+          ],
+          "h": []
+        },
+        {
+          "identifier": "assists",
+          "a": [
+            {
+              "value": 1,
+              "element": 366
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 236
+            }
+          ]
+        },
+        {
+          "identifier": "own_goals",
+          "a": [
+            {
+              "value": 1,
+              "element": 357
+            }
+          ],
+          "h": []
+        },
+        {
+          "identifier": "penalties_saved",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_missed",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "yellow_cards",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "red_cards",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "saves",
+          "a": [
+            {
+              "value": 1,
+              "element": 350
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 226
+            }
+          ]
+        },
+        {
+          "identifier": "bonus",
+          "a": [
+            {
+              "value": 3,
+              "element": 368
+            },
+            {
+              "value": 2,
+              "element": 366
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 236
+            }
+          ]
+        },
+        {
+          "identifier": "bps",
+          "a": [
+            {
+              "value": 31,
+              "element": 368
+            },
+            {
+              "value": 23,
+              "element": 366
+            },
+            {
+              "value": 9,
+              "element": 372
+            },
+            {
+              "value": 7,
+              "element": 362
+            },
+            {
+              "value": 6,
+              "element": 358
+            },
+            {
+              "value": 5,
+              "element": 627
+            },
+            {
+              "value": 4,
+              "element": 356
+            },
+            {
+              "value": 3,
+              "element": 350
+            },
+            {
+              "value": 2,
+              "element": 369
+            },
+            {
+              "value": 1,
+              "element": 379
+            },
+            {
+              "value": -4,
+              "element": 357
+            }
+          ],
+          "h": [
+            {
+              "value": 14,
+              "element": 236
+            },
+            {
+              "value": 11,
+              "element": 238
+            },
+            {
+              "value": 8,
+              "element": 245
+            },
+            {
+              "value": 7,
+              "element": 239
+            },
+            {
+              "value": 5,
+              "element": 247
+            },
+            {
+              "value": 3,
+              "element": 226
+            },
+            {
+              "value": -1,
+              "element": 231
+            },
+            {
+              "value": -1,
+              "element": 249
+            }
+          ]
+        },
+        {
+          "identifier": "defensive_contribution",
+          "a": [
+            {
+              "value": 8,
+              "element": 366
+            },
+            {
+              "value": 5,
+              "element": 372
+            },
+            {
+              "value": 5,
+              "element": 627
+            },
+            {
+              "value": 4,
+              "element": 362
+            },
+            {
+              "value": 3,
+              "element": 356
+            },
+            {
+              "value": 3,
+              "element": 357
+            },
+            {
+              "value": 3,
+              "element": 368
+            },
+            {
+              "value": 2,
+              "element": 358
+            },
+            {
+              "value": 1,
+              "element": 379
+            }
+          ],
+          "h": [
+            {
+              "value": 9,
+              "element": 247
+            },
+            {
+              "value": 7,
+              "element": 232
+            },
+            {
+              "value": 7,
+              "element": 245
+            },
+            {
+              "value": 6,
+              "element": 236
+            },
+            {
+              "value": 4,
+              "element": 233
+            },
+            {
+              "value": 4,
+              "element": 239
+            },
+            {
+              "value": 3,
+              "element": 230
+            },
+            {
+              "value": 3,
+              "element": 238
+            },
+            {
+              "value": 2,
+              "element": 231
+            },
+            {
+              "value": 2,
+              "element": 249
+            }
+          ]
+        }
+      ],
       "team_h_difficulty": 4,
       "team_a_difficulty": 3,
       "pulse_id": 0
@@ -39802,362 +40058,362 @@
       "leagueName": "Fantasy with Heng",
       "managers": [
         {
-          "id": 2019453,
-          "name": "Seyha ly",
-          "teamName": "The Red Devil",
-          "avatar": "SE"
-        },
-        {
           "id": 145847,
           "name": "Hokheng Ker",
           "teamName": "Undefeated",
           "avatar": "HO"
+        },
+        {
+          "id": 2019453,
+          "name": "Seyha ly",
+          "teamName": "The Red Devil",
+          "avatar": "SE"
         }
       ],
       "gameweeks": [
         {
           "gw": 1,
           "scores": {
-            "2019453": 41,
-            "145847": 43
+            "145847": 43,
+            "2019453": 41
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 11,
-            "145847": 2
+            "145847": 2,
+            "2019453": 11
           },
           "captainPoints": {
-            "2019453": 4,
-            "145847": 4
+            "145847": 4,
+            "2019453": 4
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 41,
-            "145847": 43
+            "145847": 43,
+            "2019453": 41
           }
         },
         {
           "gw": 2,
           "scores": {
-            "2019453": 87,
-            "145847": 103
+            "145847": 103,
+            "2019453": 87
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 3,
-            "145847": 13
+            "145847": 13,
+            "2019453": 3
           },
           "captainPoints": {
-            "2019453": 26,
-            "145847": 46
+            "145847": 46,
+            "2019453": 26
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 128,
-            "145847": 146
+            "145847": 146,
+            "2019453": 128
           }
         },
         {
           "gw": 3,
           "scores": {
-            "2019453": 63,
-            "145847": 41
+            "145847": 41,
+            "2019453": 63
           },
           "hits": {
-            "2019453": 4,
-            "145847": 0
+            "145847": 0,
+            "2019453": 4
           },
           "transfers": {
-            "2019453": 3,
-            "145847": 2
+            "145847": 2,
+            "2019453": 3
           },
           "benchPoints": {
-            "2019453": 11,
-            "145847": 5
+            "145847": 5,
+            "2019453": 11
           },
           "captainPoints": {
-            "2019453": 18,
-            "145847": 6
+            "145847": 6,
+            "2019453": 18
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 187,
-            "145847": 187
+            "145847": 187,
+            "2019453": 187
           }
         },
         {
           "gw": 4,
           "scores": {
-            "2019453": 72,
-            "145847": 95
+            "145847": 95,
+            "2019453": 72
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 1
+            "145847": 1,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 8,
-            "145847": 15
+            "145847": 15,
+            "2019453": 8
           },
           "captainPoints": {
-            "2019453": 18,
-            "145847": 18
+            "145847": 18,
+            "2019453": 18
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 259,
-            "145847": 282
+            "145847": 282,
+            "2019453": 259
           }
         },
         {
           "gw": 5,
           "scores": {
-            "2019453": 33,
-            "145847": 41
+            "145847": 41,
+            "2019453": 33
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 2,
-            "145847": 1
+            "145847": 1,
+            "2019453": 2
           },
           "benchPoints": {
-            "2019453": 7,
-            "145847": 20
+            "145847": 20,
+            "2019453": 7
           },
           "captainPoints": {
-            "2019453": 12,
-            "145847": 4
+            "145847": 4,
+            "2019453": 12
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 292,
-            "145847": 323
+            "145847": 323,
+            "2019453": 292
           }
         },
         {
           "gw": 6,
           "scores": {
-            "2019453": 69,
-            "145847": 60
+            "145847": 60,
+            "2019453": 69
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 4,
-            "145847": 15
+            "145847": 15,
+            "2019453": 4
           },
           "captainPoints": {
-            "2019453": 24,
-            "145847": 24
+            "145847": 24,
+            "2019453": 24
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 361,
-            "145847": 383
+            "145847": 383,
+            "2019453": 361
           }
         },
         {
           "gw": 7,
           "scores": {
-            "2019453": 71,
-            "145847": 52
+            "145847": 52,
+            "2019453": 71
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 5,
-            "145847": 19
+            "145847": 19,
+            "2019453": 5
           },
           "captainPoints": {
-            "2019453": 26,
-            "145847": 8
+            "145847": 8,
+            "2019453": 26
           },
           "chipsUsed": {
             "145847": "wildcard"
           },
           "seasonTotals": {
-            "2019453": 432,
-            "145847": 435
+            "145847": 435,
+            "2019453": 432
           }
         },
         {
           "gw": 8,
           "scores": {
-            "2019453": 45,
-            "145847": 47
+            "145847": 47,
+            "2019453": 45
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 1,
-            "145847": 2
+            "145847": 2,
+            "2019453": 1
           },
           "benchPoints": {
-            "2019453": 13,
-            "145847": 14
+            "145847": 14,
+            "2019453": 13
           },
           "captainPoints": {
-            "2019453": 16,
-            "145847": 0
+            "145847": 0,
+            "2019453": 16
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 477,
-            "145847": 482
+            "145847": 482,
+            "2019453": 477
           }
         },
         {
           "gw": 9,
           "scores": {
-            "2019453": 56,
-            "145847": 43
+            "145847": 43,
+            "2019453": 56
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 3,
-            "145847": 1
+            "145847": 1,
+            "2019453": 3
           },
           "benchPoints": {
-            "2019453": 14,
-            "145847": 8
+            "145847": 8,
+            "2019453": 14
           },
           "captainPoints": {
-            "2019453": 4,
-            "145847": 4
+            "145847": 4,
+            "2019453": 4
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 533,
-            "145847": 525
+            "145847": 525,
+            "2019453": 533
           }
         },
         {
           "gw": 10,
           "scores": {
-            "2019453": 55,
-            "145847": 39
+            "145847": 39,
+            "2019453": 55
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 23,
-            "145847": 1
+            "145847": 1,
+            "2019453": 23
           },
           "captainPoints": {
-            "2019453": 4,
-            "145847": 2
+            "145847": 2,
+            "2019453": 4
           },
           "chipsUsed": {
             "2019453": "wildcard"
           },
           "seasonTotals": {
-            "2019453": 588,
-            "145847": 564
+            "145847": 564,
+            "2019453": 588
           }
         },
         {
           "gw": 11,
           "scores": {
-            "2019453": 64,
-            "145847": 80
+            "145847": 80,
+            "2019453": 64
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 2
+            "145847": 2,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 0,
-            "145847": 8
+            "145847": 8,
+            "2019453": 0
           },
           "captainPoints": {
-            "2019453": 4,
-            "145847": 42
+            "145847": 42,
+            "2019453": 4
           },
           "chipsUsed": {
-            "2019453": "bboost",
-            "145847": "3xc"
+            "145847": "3xc",
+            "2019453": "bboost"
           },
           "seasonTotals": {
-            "2019453": 652,
-            "145847": 644
+            "145847": 644,
+            "2019453": 652
           }
         },
         {
           "gw": 12,
           "scores": {
-            "2019453": 10,
-            "145847": 17
+            "145847": 17,
+            "2019453": 10
           },
           "hits": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "transfers": {
-            "2019453": 0,
-            "145847": 1
+            "145847": 1,
+            "2019453": 0
           },
           "benchPoints": {
-            "2019453": 0,
-            "145847": 0
+            "145847": 0,
+            "2019453": 0
           },
           "captainPoints": {
-            "2019453": 6,
-            "145847": 0
+            "145847": 0,
+            "2019453": 6
           },
           "chipsUsed": {
             "2019453": "3xc"
           },
           "seasonTotals": {
-            "2019453": 662,
-            "145847": 661
+            "145847": 661,
+            "2019453": 662
           }
         },
         {
