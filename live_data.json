@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T02:23:38Z",
+  "lastUpdated": "2026-11-30T11:55:37Z",
   "currentGw": 12,
   "eventStatuses": {
     "1": {
@@ -131,27 +131,27 @@
       "is_previous": false,
       "is_next": false,
       "deadline_time": "2026-11-27T18:30:00Z",
-      "bonus_added": false,
-      "leagues": "",
-      "points": "p",
+      "bonus_added": true,
+      "leagues": "Updating",
+      "points": "r",
       "daily_status": [
         {
-          "bonus_added": false,
+          "bonus_added": true,
           "date": "2026-11-27",
           "event": 12,
-          "points": "p"
+          "points": "r"
         },
         {
-          "bonus_added": false,
+          "bonus_added": true,
           "date": "2026-11-28",
           "event": 12,
-          "points": "p"
+          "points": "r"
         },
         {
-          "bonus_added": false,
+          "bonus_added": true,
           "date": "2026-11-29",
           "event": 12,
-          "points": "p"
+          "points": "r"
         }
       ]
     },
@@ -20657,7 +20657,7 @@
     {
       "code": 2645313,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 119,
       "kickoff_time": "2026-11-27T20:00:00Z",
@@ -21030,7 +21030,7 @@
     {
       "code": 2645311,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 117,
       "kickoff_time": "2026-11-28T15:00:00Z",
@@ -21404,7 +21404,7 @@
     {
       "code": 2645312,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 118,
       "kickoff_time": "2026-11-28T15:00:00Z",
@@ -21769,7 +21769,7 @@
     {
       "code": 2645310,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 116,
       "kickoff_time": "2026-11-28T17:30:00Z",
@@ -22162,7 +22162,7 @@
     {
       "code": 2645308,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 114,
       "kickoff_time": "2026-11-29T12:00:00Z",
@@ -22527,7 +22527,7 @@
     {
       "code": 2645306,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 112,
       "kickoff_time": "2026-11-29T14:05:00Z",
@@ -22909,7 +22909,7 @@
     {
       "code": 2645307,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 113,
       "kickoff_time": "2026-11-29T14:05:00Z",
@@ -23298,7 +23298,7 @@
     {
       "code": 2645309,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 115,
       "kickoff_time": "2026-11-29T14:05:00Z",
@@ -23692,7 +23692,7 @@
     {
       "code": 2645314,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 120,
       "kickoff_time": "2026-11-29T14:05:00Z",
@@ -24059,7 +24059,7 @@
     {
       "code": 2645305,
       "event": 12,
-      "finished": false,
+      "finished": true,
       "finished_provisional": true,
       "id": 111,
       "kickoff_time": "2026-11-29T16:30:00Z",
@@ -26244,18 +26244,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 12,
-          "total_points": 604,
-          "rank": 4394771,
-          "rank_sort": 4428525,
-          "overall_rank": 5044909,
-          "percentile_rank": 40,
-          "overall_rank_percentage": "45",
+          "points": 49,
+          "total_points": 641,
+          "rank": 4520119,
+          "rank_sort": 4555584,
+          "overall_rank": 5005093,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "44",
           "bank": 13,
           "value": 1022,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 3
+          "points_on_bench": 6
         },
         "automatic_subs": []
       }
@@ -27999,18 +27999,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 2,
-          "total_points": 647,
-          "rank": 10566064,
-          "rank_sort": 10585848,
-          "overall_rank": 2882353,
-          "percentile_rank": 95,
-          "overall_rank_percentage": "26",
+          "points": 59,
+          "total_points": 704,
+          "rank": 1478973,
+          "rank_sort": 1492604,
+          "overall_rank": 2019341,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "18",
           "bank": 3,
           "value": 1036,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 1
+          "points_on_bench": 9
         },
         "automatic_subs": []
       }
@@ -29714,18 +29714,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 9,
-          "total_points": 639,
-          "rank": 6318349,
-          "rank_sort": 6332952,
-          "overall_rank": 3272339,
-          "percentile_rank": 60,
-          "overall_rank_percentage": "29",
+          "points": 57,
+          "total_points": 687,
+          "rank": 2024653,
+          "rank_sort": 2036704,
+          "overall_rank": 2760145,
+          "percentile_rank": 20,
+          "overall_rank_percentage": "24",
           "bank": 4,
           "value": 1022,
           "event_transfers": 2,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 3
         },
         "automatic_subs": []
       }
@@ -31450,13 +31450,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 4,
-          "total_points": 616,
-          "rank": 9435670,
-          "rank_sort": 9455346,
-          "overall_rank": 4442515,
-          "percentile_rank": 85,
-          "overall_rank_percentage": "39",
+          "points": 52,
+          "total_points": 664,
+          "rank": 3668180,
+          "rank_sort": 3682512,
+          "overall_rank": 3871348,
+          "percentile_rank": 35,
+          "overall_rank_percentage": "34",
           "bank": 10,
           "value": 1015,
           "event_transfers": 2,
@@ -33210,18 +33210,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 9,
-          "total_points": 595,
-          "rank": 6318349,
-          "rank_sort": 6332956,
-          "overall_rank": 5504171,
-          "percentile_rank": 60,
-          "overall_rank_percentage": "49",
+          "points": 52,
+          "total_points": 638,
+          "rank": 3668180,
+          "rank_sort": 3682500,
+          "overall_rank": 5153648,
+          "percentile_rank": 35,
+          "overall_rank_percentage": "46",
           "bank": 5,
           "value": 1029,
           "event_transfers": 2,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 11
         },
         "automatic_subs": []
       }
@@ -34932,18 +34932,18 @@
         "active_chip": "3xc",
         "entry_history": {
           "event": 12,
-          "points": 10,
-          "total_points": 662,
-          "rank": 5399901,
-          "rank_sort": 5436399,
-          "overall_rank": 2192803,
-          "percentile_rank": 50,
-          "overall_rank_percentage": "19",
+          "points": 52,
+          "total_points": 704,
+          "rank": 3371918,
+          "rank_sort": 3405012,
+          "overall_rank": 1998367,
+          "percentile_rank": 30,
+          "overall_rank_percentage": "18",
           "bank": 1,
           "value": 1021,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 6
         },
         "automatic_subs": []
       }
@@ -36640,18 +36640,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 25,
-          "total_points": 348,
-          "rank": 914580,
-          "rank_sort": 924645,
-          "overall_rank": 10655634,
-          "percentile_rank": 10,
-          "overall_rank_percentage": "94",
+          "points": 50,
+          "total_points": 373,
+          "rank": 4375010,
+          "rank_sort": 4396351,
+          "overall_rank": 10687434,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "95",
           "bank": 113,
           "value": 1041,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 4
         },
         "automatic_subs": []
       }
@@ -38362,18 +38362,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 12,
-          "points": 17,
-          "total_points": 661,
-          "rank": 2649919,
-          "rank_sort": 2651329,
-          "overall_rank": 2241719,
-          "percentile_rank": 25,
-          "overall_rank_percentage": "20",
+          "points": 58,
+          "total_points": 702,
+          "rank": 1712599,
+          "rank_sort": 1714091,
+          "overall_rank": 2086616,
+          "percentile_rank": 20,
+          "overall_rank_percentage": "18",
           "bank": 1,
           "value": 1022,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 6
         },
         "automatic_subs": []
       }
@@ -41587,13 +41587,13 @@
         {
           "gw": 12,
           "scores": {
-            "2019453": 10,
-            "2067578": 2,
-            "2023789": 9,
-            "2026160": 4,
-            "2023013": 12,
-            "2024611": 9,
-            "2026484": 25
+            "2019453": 52,
+            "2067578": 59,
+            "2023789": 57,
+            "2026160": 52,
+            "2023013": 49,
+            "2024611": 52,
+            "2026484": 50
           },
           "hits": {
             "2019453": 0,
@@ -41614,13 +41614,13 @@
             "2026484": 1
           },
           "benchPoints": {
-            "2019453": 0,
-            "2067578": 1,
-            "2023789": 0,
+            "2019453": 6,
+            "2067578": 9,
+            "2023789": 3,
             "2026160": 7,
-            "2023013": 3,
-            "2024611": 0,
-            "2026484": 0
+            "2023013": 6,
+            "2024611": 11,
+            "2026484": 4
           },
           "captainPoints": {
             "2019453": 6,
@@ -41635,13 +41635,13 @@
             "2019453": "3xc"
           },
           "seasonTotals": {
-            "2019453": 662,
-            "2067578": 647,
-            "2023789": 639,
-            "2026160": 616,
-            "2023013": 604,
-            "2024611": 595,
-            "2026484": 348
+            "2019453": 704,
+            "2067578": 704,
+            "2023789": 687,
+            "2026160": 664,
+            "2023013": 641,
+            "2024611": 638,
+            "2026484": 373
           }
         },
         {
@@ -42332,8 +42332,8 @@
         {
           "gw": 12,
           "scores": {
-            "2019453": 10,
-            "145847": 17
+            "2019453": 52,
+            "145847": 58
           },
           "hits": {
             "2019453": 0,
@@ -42344,8 +42344,8 @@
             "145847": 1
           },
           "benchPoints": {
-            "2019453": 0,
-            "145847": 0
+            "2019453": 6,
+            "145847": 6
           },
           "captainPoints": {
             "2019453": 6,
@@ -42355,8 +42355,8 @@
             "2019453": "3xc"
           },
           "seasonTotals": {
-            "2019453": 662,
-            "145847": 661
+            "2019453": 704,
+            "145847": 702
           }
         },
         {
