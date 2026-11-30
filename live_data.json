@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:58:26Z",
+  "lastUpdated": "2026-11-30T02:23:38Z",
   "currentGw": 12,
   "eventStatuses": {
     "1": {
@@ -1583,7 +1583,7 @@
       "team_name": "Aston Villa",
       "team_id": 2,
       "event_points": 0,
-      "now_cost": "4.4",
+      "now_cost": "4.3",
       "opponent": "IPS",
       "opponent_short": "IPS",
       "difficulty": 2,
@@ -2159,7 +2159,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 7,
-      "now_cost": "6.6",
+      "now_cost": "6.7",
       "opponent": "FUL",
       "opponent_short": "FUL",
       "difficulty": 3,
@@ -5021,7 +5021,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 2,
@@ -5849,7 +5849,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 0,
-      "now_cost": "4.5",
+      "now_cost": "4.4",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
@@ -6281,7 +6281,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 1,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "opponent": "BOU",
       "opponent_short": "BOU",
       "difficulty": 3,
@@ -6532,7 +6532,7 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "4.2",
       "opponent": "CRY",
       "opponent_short": "CRY",
@@ -7181,7 +7181,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 1,
-      "now_cost": "3.9",
+      "now_cost": "3.8",
       "opponent": "AVL",
       "opponent_short": "AVL",
       "difficulty": 3,
@@ -8873,7 +8873,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 1,
-      "now_cost": "6.5",
+      "now_cost": "6.4",
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
@@ -9323,7 +9323,7 @@
       "team_name": "Man City",
       "team_id": 15,
       "event_points": 0,
-      "now_cost": "7.8",
+      "now_cost": "7.7",
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 5,
@@ -9971,7 +9971,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 1,
-      "now_cost": "7.8",
+      "now_cost": "7.7",
       "opponent": "BRE",
       "opponent_short": "BRE",
       "difficulty": 3,
@@ -10187,7 +10187,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 0,
-      "now_cost": "6.9",
+      "now_cost": "6.8",
       "opponent": "BRE",
       "opponent_short": "BRE",
       "difficulty": 3,
@@ -11393,7 +11393,7 @@
       "team_name": "Spurs",
       "team_id": 19,
       "event_points": 7,
-      "now_cost": "5.2",
+      "now_cost": "5.3",
       "opponent": "SUN",
       "opponent_short": "SUN",
       "difficulty": 3,
@@ -12545,7 +12545,7 @@
       "team_name": "Sunderland",
       "team_id": 20,
       "event_points": 1,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
@@ -20254,7 +20254,7 @@
       "276": 0,
       "277": 0,
       "278": 0,
-      "279": 1,
+      "279": 3,
       "280": 0,
       "281": 0,
       "282": 0,
@@ -23089,6 +23089,10 @@
             },
             {
               "value": 3,
+              "element": 586
+            },
+            {
+              "value": 3,
               "element": 617
             },
             {
@@ -23106,10 +23110,6 @@
             {
               "value": 2,
               "element": 279
-            },
-            {
-              "value": 1,
-              "element": 586
             },
             {
               "value": -3,
@@ -23134,19 +23134,19 @@
               "element": 644
             },
             {
-              "value": 16,
-              "element": 42
+              "value": 18,
+              "element": 214
             },
             {
-              "value": 15,
-              "element": 214
+              "value": 16,
+              "element": 42
             },
             {
               "value": 13,
               "element": 647
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 207
             },
             {
@@ -23176,6 +23176,10 @@
             {
               "value": -2,
               "element": 588
+            },
+            {
+              "value": -3,
+              "element": 153
             }
           ]
         },
@@ -23183,7 +23187,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 9,
+              "value": 10,
               "element": 279
             },
             {
@@ -23200,14 +23204,14 @@
             },
             {
               "value": 8,
-              "element": 638
-            },
-            {
-              "value": 7,
               "element": 290
             },
             {
-              "value": 6,
+              "value": 8,
+              "element": 638
+            },
+            {
+              "value": 5,
               "element": 295
             },
             {
@@ -23249,7 +23253,7 @@
               "element": 207
             },
             {
-              "value": 7,
+              "value": 6,
               "element": 204
             },
             {
@@ -23258,15 +23262,15 @@
             },
             {
               "value": 5,
+              "element": 153
+            },
+            {
+              "value": 5,
               "element": 214
             },
             {
               "value": 5,
               "element": 644
-            },
-            {
-              "value": 4,
-              "element": 153
             },
             {
               "value": 3,
@@ -24218,12 +24222,12 @@
               "element": 616
             },
             {
-              "value": 27,
-              "element": 155
+              "value": 25,
+              "element": 237
             },
             {
               "value": 24,
-              "element": 237
+              "element": 155
             },
             {
               "value": 15,
@@ -24272,24 +24276,24 @@
               "element": 16
             },
             {
-              "value": 15,
-              "element": 14
-            },
-            {
-              "value": 15,
+              "value": 17,
               "element": 452
             },
             {
-              "value": 13,
-              "element": 5
+              "value": 15,
+              "element": 14
             },
             {
               "value": 13,
               "element": 17
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 1
+            },
+            {
+              "value": 11,
+              "element": 5
             },
             {
               "value": 9,
@@ -24300,7 +24304,7 @@
               "element": 7
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 31
             },
             {
@@ -24308,7 +24312,7 @@
               "element": 15
             },
             {
-              "value": 3,
+              "value": 4,
               "element": 4
             },
             {
@@ -24316,7 +24320,7 @@
               "element": 20
             },
             {
-              "value": -1,
+              "value": 1,
               "element": 9
             },
             {
@@ -24366,11 +24370,11 @@
             },
             {
               "value": 3,
-              "element": 389
+              "element": 237
             },
             {
-              "value": 2,
-              "element": 237
+              "value": 3,
+              "element": 389
             },
             {
               "value": 1,
@@ -24392,11 +24396,11 @@
             },
             {
               "value": 6,
-              "element": 31
+              "element": 4
             },
             {
-              "value": 4,
-              "element": 4
+              "value": 6,
+              "element": 31
             },
             {
               "value": 4,
@@ -24424,15 +24428,15 @@
             },
             {
               "value": 3,
+              "element": 17
+            },
+            {
+              "value": 3,
               "element": 25
             },
             {
               "value": 3,
               "element": 557
-            },
-            {
-              "value": 2,
-              "element": 17
             },
             {
               "value": 2,
