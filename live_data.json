@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T16:55:36Z",
+  "lastUpdated": "2026-12-16T07:48:56Z",
   "currentGw": 15,
   "eventStatuses": {
     "1": {
@@ -8351,7 +8351,7 @@
       "team_name": "Leeds",
       "team_id": 13,
       "event_points": 0,
-      "now_cost": "4.0",
+      "now_cost": "3.9",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
@@ -8513,7 +8513,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 0,
-      "now_cost": "4.0",
+      "now_cost": "3.9",
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
