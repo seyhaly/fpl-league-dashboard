@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T18:25:31Z",
+  "lastUpdated": "2026-12-17T00:24:12Z",
   "currentGw": 15,
   "eventStatuses": {
     "1": {
@@ -827,7 +827,7 @@
       "team_name": "Arsenal",
       "team_id": 1,
       "event_points": 15,
-      "now_cost": "6.6",
+      "now_cost": "6.7",
       "opponent": "BOU",
       "opponent_short": "BOU",
       "difficulty": 3,
@@ -5849,7 +5849,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 0,
-      "now_cost": "4.4",
+      "now_cost": "4.3",
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
@@ -7523,7 +7523,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 2,
-      "now_cost": "5.4",
+      "now_cost": "5.3",
       "opponent": "NEW",
       "opponent_short": "NEW",
       "difficulty": 3,
@@ -7577,7 +7577,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 0,
-      "now_cost": "5.4",
+      "now_cost": "5.3",
       "opponent": "NEW",
       "opponent_short": "NEW",
       "difficulty": 3,
