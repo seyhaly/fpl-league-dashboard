@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:11:45Z",
+  "lastUpdated": "2026-12-18T01:29:23Z",
   "currentGw": 15,
   "eventStatuses": {
     "1": {
@@ -4967,7 +4967,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 0,
-      "now_cost": "6.2",
+      "now_cost": "6.1",
       "opponent": "MUN",
       "opponent_short": "MUN",
       "difficulty": 2,
@@ -7343,7 +7343,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 1,
-      "now_cost": "4.0",
+      "now_cost": "3.9",
       "opponent": "NEW",
       "opponent_short": "NEW",
       "difficulty": 3,
