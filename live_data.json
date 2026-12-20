@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T20:40:51Z",
+  "lastUpdated": "2026-12-20T23:51:28Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -25635,12 +25635,12 @@
               "element": 591
             },
             {
-              "value": 8,
-              "element": 300
+              "value": 9,
+              "element": 315
             },
             {
               "value": 8,
-              "element": 315
+              "element": 300
             },
             {
               "value": 7,
@@ -25675,7 +25675,7 @@
               "element": 259
             },
             {
-              "value": -3,
+              "value": -4,
               "element": 304
             },
             {
@@ -25709,7 +25709,7 @@
               "element": 124
             },
             {
-              "value": 30,
+              "value": 31,
               "element": 113
             },
             {
@@ -25725,7 +25725,7 @@
               "element": 122
             },
             {
-              "value": 21,
+              "value": 23,
               "element": 328
             },
             {
@@ -25770,11 +25770,11 @@
               "element": 259
             },
             {
-              "value": 12,
+              "value": 11,
               "element": 304
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 310
             },
             {
@@ -25828,16 +25828,16 @@
               "element": 114
             },
             {
+              "value": 7,
+              "element": 639
+            },
+            {
               "value": 6,
               "element": 138
             },
             {
               "value": 6,
               "element": 504
-            },
-            {
-              "value": 6,
-              "element": 639
             },
             {
               "value": 3,
