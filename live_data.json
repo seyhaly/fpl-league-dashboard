@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T06:46:05Z",
+  "lastUpdated": "2026-12-20T12:53:48Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -11590,7 +11590,7 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 3,
+      "event_points": 2,
       "now_cost": "5.2",
       "opponent": "LIV",
       "opponent_short": "LIV",
@@ -23296,7 +23296,7 @@
       "452": 0,
       "453": 18,
       "454": 1,
-      "455": 3,
+      "455": 2,
       "456": 6,
       "457": 5,
       "458": 5,
@@ -25187,10 +25187,6 @@
             {
               "value": 2,
               "element": 515
-            },
-            {
-              "value": 1,
-              "element": 455
             }
           ],
           "h": [
@@ -25216,7 +25212,7 @@
               "element": 455
             },
             {
-              "value": 21,
+              "value": 22,
               "element": 496
             },
             {
@@ -25274,7 +25270,7 @@
               "element": 367
             },
             {
-              "value": 25,
+              "value": 28,
               "element": 366
             },
             {
@@ -25302,12 +25298,12 @@
               "element": 362
             },
             {
-              "value": 9,
-              "element": 379
-            },
-            {
               "value": 7,
               "element": 358
+            },
+            {
+              "value": 6,
+              "element": 379
             },
             {
               "value": 5,
