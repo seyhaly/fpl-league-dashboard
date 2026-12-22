@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T15:28:41Z",
+  "lastUpdated": "2026-12-22T20:56:44Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -283,7 +283,7 @@
       "is_current": false,
       "is_previous": false,
       "is_next": false,
-      "deadline_time": "2027-02-06T13:30:00Z",
+      "deadline_time": "2027-02-05T18:30:00Z",
       "bonus_added": false,
       "leagues": "Updating"
     },
@@ -294,7 +294,7 @@
       "is_current": false,
       "is_previous": false,
       "is_next": false,
-      "deadline_time": "2027-02-10T18:30:00Z",
+      "deadline_time": "2027-02-09T18:00:00Z",
       "bonus_added": false,
       "leagues": "Updating"
     },
@@ -305,7 +305,7 @@
       "is_current": false,
       "is_previous": false,
       "is_next": false,
-      "deadline_time": "2027-02-20T13:30:00Z",
+      "deadline_time": "2027-02-20T11:00:00Z",
       "bonus_added": false,
       "leagues": "Updating"
     },
@@ -316,7 +316,7 @@
       "is_current": false,
       "is_previous": false,
       "is_next": false,
-      "deadline_time": "2027-02-27T13:30:00Z",
+      "deadline_time": "2027-02-26T18:30:00Z",
       "bonus_added": false,
       "leagues": "Updating"
     },
