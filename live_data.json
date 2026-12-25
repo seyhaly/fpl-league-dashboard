@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:09:51Z",
+  "lastUpdated": "2026-12-25T02:28:59Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -1043,7 +1043,7 @@
       "team_name": "Arsenal",
       "team_id": 1,
       "event_points": 1,
-      "now_cost": "4.6",
+      "now_cost": "4.5",
       "opponent": "MUN",
       "opponent_short": "MUN",
       "difficulty": 2,
@@ -6749,7 +6749,7 @@
       "team_name": "Hull City",
       "team_id": 11,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 5,
@@ -11627,7 +11627,7 @@
       "team_name": "Spurs",
       "team_id": 19,
       "event_points": 2,
-      "now_cost": "5.2",
+      "now_cost": "5.1",
       "opponent": "LIV",
       "opponent_short": "LIV",
       "difficulty": 4,
