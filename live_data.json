@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:43:57Z",
+  "lastUpdated": "2026-12-31T19:01:20Z",
   "currentGw": 18,
   "eventStatuses": {
     "1": {
@@ -191,14 +191,14 @@
     },
     "18": {
       "gw": 18,
-      "finished": false,
-      "data_checked": false,
+      "finished": true,
+      "data_checked": true,
       "is_current": true,
       "is_previous": false,
       "is_next": false,
       "deadline_time": "2026-12-29T18:00:00Z",
       "bonus_added": true,
-      "leagues": "Updating",
+      "leagues": "Updated",
       "points": "r",
       "daily_status": [
         {
